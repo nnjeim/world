@@ -37,6 +37,34 @@ To reproduce this addition, run `scripts/import-cayman.py` against the retained 
 in a checkout of the baseline commit that has no Cayman districts. The importer appends
 new package IDs; updating existing records requires reviewing their stable IDs first.
 
+## Bahrain and Oman governorates — reviewed 17 December 2026
+
+- Bahrain has four governorates: Capital, Muharraq, Northern and Southern
+  ([Bahrain eGovernment, About Bahrain](https://www.bahrain.bh/wps/portal/en/BNP/SiteMap/?1dmy&page=Content.Details.Page&urile=wcm%3Apath%3A%2Fbnp_en%2Fabout%2Bthe%2Bkingdom%2Fabout%2Bbahrain%2Fabout%2Bbahrain),
+  retrieved 17 December 2026). The Central governorate (`16`) was dissolved in 2014.
+- Oman has eleven governorates ([Ministry of Economy](http://web.archive.org/web/20260119172646/https://www.economy.gov.om/en/Page.aspx?I=10)).
+  The [Governorates Law](http://web.archive.org/web/20261019224145/https://bur.gov.om/assets/pdf/en/governorate-system.pdf)
+  lists North and South Al Batinah and North and South Al Sharqiyah; there is no single
+  Al Batinah or Al Sharqiyah region. The dataset already had all four current governorates,
+  so `BA` and `SH` duplicated the regions they replaced in 2011.
+- ISO 3166-2 no longer lists BH-16, OM-BA or OM-SH
+  ([iso-codes `iso_3166-2.json`](http://web.archive.org/web/20261216203730/https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/main/data/iso_3166-2.json)),
+  and CLDR lists `bh16`, `omba` and `omsh` as deprecated
+  ([`common/validity/subdivision.xml`](http://web.archive.org/web/20261011125216/https://github.com/unicode-org/cldr/blob/main/common/validity/subdivision.xml)).
+- Retired state IDs: 1996 Central (BH, `16`), 3050 Al Batinah Region (OM, `BA`) and
+  3051 Ash Sharqiyah Region (OM, `SH`). The IDs are not reused.
+- Moved cities, IDs kept:
+  - 9758 Madīnat Ḩamad → 1994 Northern (`17`). The Northern Area Municipality lists
+    Hamad Town in the Northern Governorate
+    ([mun.gov.bh](http://web.archive.org/web/20261216211930/https://www.mun.gov.bh/newportal/en/north-area-municipality/about-municipality)).
+  - 79931 Barkā’, 79933 Bayt al ‘Awābī, 79943 Oman Smart Future City and 79944 Rustaq →
+    3049 Al Batinah South (`BJ`). The Governorates Law puts the wilayats of Rustaq,
+    Al Awabi, Barka and Al Musannah in South Al Batinah.
+  - 79949 Sur → 3054 Ash Sharqiyah South (`SJ`). Sur is the centre of South Al Sharqiyah.
+- The upstream countries-states-cities dataset made the same changes in
+  [dr5hn/countries-states-cities-database#1274](https://github.com/dr5hn/countries-states-cities-database/pull/1274)
+  and [#1283](https://github.com/dr5hn/countries-states-cities-database/pull/1283).
+
 ## Internal metadata corrections
 
 - Tai Po District (source state ID 4885) used `KH`; its parent country ID 98 is Hong Kong
