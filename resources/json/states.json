@@ -3278,17 +3278,6 @@
         "longitude": null
     },
     {
-        "id": 1996,
-        "name": "Central",
-        "country_id": 18,
-        "country_code": "BH",
-        "country_name": "Bahrain",
-        "state_code": "16",
-        "type": null,
-        "latitude": "26.14260930",
-        "longitude": "50.56532940"
-    },
-    {
         "id": 1995,
         "name": "Muharraq",
         "country_id": 18,
@@ -33198,17 +33187,6 @@
         "longitude": "56.72989040"
     },
     {
-        "id": 3050,
-        "name": "Al Batinah Region",
-        "country_id": 166,
-        "country_code": "OM",
-        "country_name": "Oman",
-        "state_code": "BA",
-        "type": null,
-        "latitude": "24.34198460",
-        "longitude": "56.72989040"
-    },
-    {
         "id": 3049,
         "name": "Al Batinah South",
         "country_id": 166,
@@ -33248,17 +33226,6 @@
         "country_code": "OM",
         "country_name": "Oman",
         "state_code": "SS",
-        "type": null,
-        "latitude": "22.71411960",
-        "longitude": "58.53080640"
-    },
-    {
-        "id": 3051,
-        "name": "Ash Sharqiyah Region",
-        "country_id": 166,
-        "country_code": "OM",
-        "country_name": "Oman",
-        "state_code": "SH",
         "type": null,
         "latitude": "22.71411960",
         "longitude": "58.53080640"

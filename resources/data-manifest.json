@@ -4,7 +4,7 @@
   "files": {
     "cities.json": {
       "records": 150734,
-      "sha256": "31aea209a9ee376a395d17ea9dba88868f9f7d9227a363f2c54e8fe1ac331255"
+      "sha256": "d921a849a34a67c60997024d6568c9c633240bf637ec60d4ca871d3bd3d115f2"
     },
     "countries.json": {
       "records": 250,
@@ -19,8 +19,8 @@
       "sha256": "c50c018549227c881e51e44f11209b53e9fd75b4f429460305a6ab8b4076b05b"
     },
     "states.json": {
-      "records": 5017,
-      "sha256": "f25146b5df90a071a670e83501badfb8799d57e6013e0387bfbc33b6b63381c3"
+      "records": 5014,
+      "sha256": "f76dfe37e36ca6662fb571a3342f2007672a523de5c217ab7ce68c90ef7c388f"
     }
   },
   "coverage": {
@@ -113,7 +113,7 @@
       "cities": 504
     },
     "BH": {
-      "states": 5,
+      "states": 4,
       "cities": 9
     },
     "BI": {
@@ -709,7 +709,7 @@
       "cities": 158
     },
     "OM": {
-      "states": 13,
+      "states": 11,
       "cities": 28
     },
     "PA": {
