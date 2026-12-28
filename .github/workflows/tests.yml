@@ -17,14 +17,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - php: '8.1'
-            laravel: '10'
-            testbench: '^8.0'
-            phpunit: '^10.0'
-          - php: '8.2'
-            laravel: '11'
-            testbench: '^9.0'
-            phpunit: '^10.0 || ^11.0'
+          # Laravel 10 and 11 are end-of-life; Composer blocks their vulnerable
+          # dependency versions, so CI can resolve dependencies on 12 and 13.
           - php: '8.2'
             laravel: '12'
             testbench: '^10.0'
